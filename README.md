@@ -9,7 +9,7 @@ One image summing up Sunday 6 December 2026 world news: six stories, six regions
 ## Run it
 
 ```sh
-node main.ts
+python3 main.py
 ```
 
 ---
